@@ -4,10 +4,7 @@ A clean and intuitive **Expense Tracker** web application built with **React** t
 
 ---
 
-## 🚀 Live Demo
 
->https://durgeshexpensetrackerapp.netlify.app/
----
 
 ## ✨ Features
 
